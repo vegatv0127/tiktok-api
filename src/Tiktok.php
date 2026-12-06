@@ -156,7 +156,7 @@ class Tiktok
      * @param int $count
      * @param int $cursor
      * @return array
-     * * @throws GuzzleException
+     * @throws GuzzleException
      */
     public function getVideoByHashTag(string $method, int $challenge_id, int $count = 10, int $cursor = 0): array
     {
@@ -172,7 +172,7 @@ class Tiktok
             $contents = json_decode($response->getBody()->getContents(), true);
             if ($contents["msg"] == "success") {
                 foreach ($contents['data']["videos"] as $key => $video) {
-                    $_video_info = Arr::only($video ?? [], ['video_id', 'region', 'duration', 'title', 'play_count', 'digg_count', 'comment_count', 'share_count', 'download_count', 'create_time', 'music_info', 'author']);
+                    $_video_info = Arr::only($video ?? [], ['video_id', 'play', 'hdplay', 'wmplay', 'cover', 'region', 'duration', 'title', 'play_count', 'digg_count', 'comment_count', 'share_count', 'download_count', 'create_time', 'music_info', 'author']);
                     $contents['data']["videos"][$key] = $_video_info;
                 }
                 return $contents['data']["videos"];
@@ -266,7 +266,7 @@ class Tiktok
             $contents = json_decode($response->getBody()->getContents(), true);
             if ($contents["msg"] == "success") {
                 foreach ($contents['data']["videos"] as $key => $video) {
-                    $_video_info = Arr::only($video ?? [], ['video_id', 'region', 'duration', 'title', 'play_count', 'digg_count', 'comment_count', 'share_count', 'download_count', 'create_time', 'music_info', 'author']);
+                    $_video_info = Arr::only($video ?? [], ['video_id', 'play', 'hdplay', 'wmplay', 'cover', 'region', 'duration', 'title', 'play_count', 'digg_count', 'comment_count', 'share_count', 'download_count', 'create_time', 'music_info', 'author']);
                     $contents['data']["videos"][$key] = $_video_info;
                 }
                 return $contents['data']["videos"];
@@ -301,7 +301,7 @@ class Tiktok
             $contents = json_decode($response->getBody()->getContents(), true);
             if ($contents["msg"] == "success") {
                 foreach ($contents['data']["videos"] as $key => $video) {
-                    $_video_info = Arr::only($video ?? [], ['video_id', 'region', 'duration', 'title', 'play_count', 'digg_count', 'comment_count', 'share_count', 'download_count', 'create_time', 'music_info', 'author']);
+                    $_video_info = Arr::only($video ?? [], ['video_id', 'play', 'hdplay', 'wmplay', 'cover', 'region', 'duration', 'title', 'play_count', 'digg_count', 'comment_count', 'share_count', 'download_count', 'create_time', 'music_info', 'author']);
                     $contents['data']["videos"][$key] = $_video_info;
                 }
                 return $contents['data']["videos"];
@@ -388,7 +388,7 @@ class Tiktok
             $contents = json_decode($response->getBody()->getContents(), true);
             if ($contents["msg"] == "success") {
                 foreach ($contents['data'] as $key => $video) {
-                    $_video_info = Arr::only($video ?? [], ['video_id', 'wmplay', 'region', 'duration', 'title', 'play_count', 'digg_count', 'comment_count', 'share_count', 'download_count', 'create_time', 'music_info', 'author']);
+                    $_video_info = Arr::only($video ?? [], ['video_id', 'play', 'hdplay', 'wmplay', 'cover', 'region', 'duration', 'title', 'play_count', 'digg_count', 'comment_count', 'share_count', 'download_count', 'create_time', 'music_info', 'author']);
                     $contents['data'][$key] = $_video_info;
                 }
                 return $contents['data'];
@@ -448,7 +448,7 @@ class Tiktok
             $contents = json_decode($response->getBody()->getContents(), true);
             if ($contents["msg"] == "success") {
                 foreach ($contents['data']["videos"] as $key => $video) {
-                    $_video_info = Arr::only($video ?? [], ['video_id', 'region', 'duration', 'title', 'play_count', 'digg_count', 'comment_count', 'share_count', 'download_count', 'create_time', 'music_info', 'author']);
+                    $_video_info = Arr::only($video ?? [], ['video_id', 'play', 'hdplay', 'wmplay', 'cover', 'region', 'duration', 'title', 'play_count', 'digg_count', 'comment_count', 'share_count', 'download_count', 'create_time', 'music_info', 'author']);
                     $contents['data']["videos"][$key] = $_video_info;
                 }
                 return $contents['data']["videos"];
@@ -554,7 +554,7 @@ class Tiktok
             $contents = json_decode($response->getBody()->getContents(), true);
             if ($contents["msg"] == "success") {
                 foreach ($contents['data']["videos"] as $key => $video) {
-                    $_video_info = Arr::only($video ?? [], ['video_id', 'region', 'duration', 'title', 'play_count', 'digg_count', 'comment_count', 'share_count', 'download_count', 'create_time', 'music_info', 'author']);
+                    $_video_info = Arr::only($video ?? [], ['video_id', 'play', 'hdplay', 'wmplay', 'cover', 'region', 'duration', 'title', 'play_count', 'digg_count', 'comment_count', 'share_count', 'download_count', 'create_time', 'music_info', 'author']);
                     $contents['data']["videos"][$key] = $_video_info;
                 }
                 return $contents['data']["videos"];
