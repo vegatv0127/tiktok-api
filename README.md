@@ -16,7 +16,7 @@
 Install the package (If you use Laravel):
 
 ```php
-composer require truongbo/tiktok-api
+composer require vegatv0127/tiktok-api
 ```
 
 Use:
